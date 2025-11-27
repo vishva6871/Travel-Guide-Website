@@ -1,0 +1,185 @@
+/* ==== Global Styles ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ==== Navbar ==== */
+nav {
+    width: 100%;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h1 {
+    color: #1a73e8;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li {
+    list-style: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: #1a73e8;
+}
+
+/* Mobile menu */
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ==== Hero Section ==== */
+.hero {
+    height: 80vh;
+    background: url("https://images.unsplash.com/photo-1518684079-3c830dcef090") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    background-size: cover;
+}
+
+.hero h2 {
+    font-size: 48px;
+    text-shadow: 2px 3px 6px #000;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 20px;
+    width: 60%;
+    text-shadow: 2px 3px 6px #000;
+}
+
+/* ==== Places Page ==== */
+.places-container {
+    padding: 50px;
+}
+
+.section-title {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1a73e8;
+}
+
+.place-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    color: #666;
+}
+
+/* ==== Details Page ==== */
+.details {
+    padding: 40px;
+}
+
+.details h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #1a73e8;
+}
+
+.details img {
+    margin: 20px 0;
+}
+
+.details p {
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* ==== Footer ==== */
+footer {
+    background: #1a73e8;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 768px) {
+    nav ul { 
+        display: none; 
+        flex-direction: column;
+        background: #fff;
+        width: 100%;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        padding: 20px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        width: 90%;
+        font-size: 16px;
+    }
+}
